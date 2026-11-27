@@ -9,17 +9,35 @@
 
 # TODO 1: Identify the information the movement process needs.
 # Consider the player's current room and movement command.
+SET current_room TO "Lobby"
+SET rooms TO dictionary of hospital rooms and valid directions (North, South, East, West)
+SET direction TO empty string
 
 # TODO 2: Prompt for and receive the player's movement command.
+OUTPUT "You are in the " + current_room
+OUTPUT "Enter a direction to move (go North, go South, go East, go West):"
+INPUT command
+SET direction TO parsed direction from command
 
 # TODO 3: Validate whether the requested movement is possible from the
 # current room. Show the decision clearly.
+IF direction IS IN valid direction for current_room THEN
 
-# TODO 4: Describe what happens when the movement command is valid.
-# Include the room update and player output.
+   # TODO 4: Describe what happens when the movement command is valid.
+   # Include the room update and player output.
+   SET current_room TO connected room in that direction
+   OUTPUT "You moved to the " + current_room
 
 # TODO 5: Describe what happens when the movement command is invalid.
-# Include the output the player should receive.
-
+ELSE
+     OUTPUT "You cannot go that way! Try a different direction."
+END IF
 # TODO 6: Show how movement fits into repeated gameplay.
 # The final game continues accepting commands until a required ending occurs.
+While current_room IS NOT "Emergency Exit" AND command IS NOT "exit" DO
+     REPEAT steps above to display room, INPUT Command, and validate movement
+     IF current_room IS "Emergency Exit" THEN
+         OUTPUT "You entered the Emergency Exit! Checking inventory to determine win or loss..."
+         END GAME
+      END IF
+END WHILE
