@@ -7,46 +7,47 @@
 
 **Theme:**
 
-TODO: Name and briefly describe your game's theme.
+Chased: A post-apocalyptic zombie survival game set inside an abandoned New Orleans Louisiana hospital. 
 
 **Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+You and three other survivors wake up trapped inside an abandoned, zombie infested building as a relentless horde of zombies hunts you through the corridors. To escape alive, you must explore the building and collect 7 survival items before you are able to escape through the horde safely. If you enter the exit room before gathering all 7 items, you will be eaten by the horde of zombies and you lose.
 
 ## Rooms
 
 Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
+1. Lobby- Start Room
+2. Waiting Room- item: Letter For Survival
+3. Security Office- item: Flashlight
+4. Pharmacy- item: First Aid Kit
+5. Cafeteria- item: Canned Food
+6. Maintenance Closet- item: Crowbar
+7. Laboratory- item: Antidote
+8. Garage- item: Car Keys
+9. Emergency Exit - Horde Zombie Room
 
-Add more rooms if your design needs them.
+
 
 ## Items
 
 With the minimum eight-room design, Project One requires at least six items.
 Every room except the start room and villain room must contain one item.
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+1. Letter For Survival
+2. Flashlight
+3. First Aid Kit
+4. Canned Food
+5. Crowbar
+6. Antidote
+7. Car Keys
 
 If you add rooms beyond the minimum, add an item for every additional room
 except the start room and villain room.
 
 ## Villain
 
-TODO: Identify and briefly describe the villain.
+Horde of Zombies are waiting in the Emergency Exit room
 
 ## Storyboard and Map Check
 
