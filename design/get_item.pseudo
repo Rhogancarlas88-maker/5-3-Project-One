@@ -11,20 +11,36 @@ START get_item
 
     # TODO 1: Identify the information the get-item process needs.
     # Consider the current room, item in that room, and player's inventory.
+    SET current_room TO player's current hospital room
+    SET room_item TO item located in current_room
+    SET inventory TO player"s list of collected items
+    SET requested_item TO empty string
 
     # TODO 2: Prompt for and receive the player's get-item command.
+     OUTPUT "Inventory: " + inventory
+     OUTPUT "Enter command ( e.g., get [item name]):"
+     INPUT command
+     SET requested_item TO parsed item name from command
 
     # TODO 3: Validate whether the requested item is available in the current
     # room. Show the decision clearly.
+    IF room_item EXISTS AND requested_item IS room_item THEN
 
-    # TODO 4: Describe what happens when the item request is valid.
-    # Include the inventory update and player output.
+        # TODO 4: Describe what happens when the item request is valid.
+        # Include the inventory update and player output.
+        ADD room_item TO inventory
+        REMOVE room_item FROM current_room
+        OUTPUT room_item + " has been added to your inventory!"
 
     # TODO 5: Describe what happens when the item request is invalid.
     # Include the output the player should receive.
+    ELSE
+        OUTPUT "That item is not available in this room."
+    END IF
 
     # TODO 6: Show how the process returns to or continues the larger gameplay
     # loop after the command is handled.
+    RETURN updated inventory and room state TO main gameplay loop
 
 END get_item
 
